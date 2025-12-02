@@ -1,2 +1,7 @@
 # bento-grid
-bento grid challenge. designing a bento grid using CSS display: grid challenge. users should be able to:  View the optimal layout for the interface depending on their device's screen size
+
+Bento grid challenge — designing a responsive bento-style layout using **CSS Grid**.  
+Users should be able to view the optimal layout for the interface depending on their device's screen size.
+
+## Built With
+- React + Vite

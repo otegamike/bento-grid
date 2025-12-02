@@ -1,0 +1,655 @@
+html {
+  font-size: 16px ;
+}
+
+*{
+  /* outline:1px solid grey ; */
+  margin: 0px;
+  padding: 0px;
+  color: black ;
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body {
+  background-color: #F5F5F5;
+  padding: 4rem 20px ;
+}
+
+.grid {
+
+    width: 100%;
+    display: flex; 
+    flex-direction: column;
+    gap: 40px ;
+}
+
+.items {
+    border-radius: 15px;
+    /* border: 1px solid black; */
+    overflow: hidden ;
+  }
+  img {
+    width: 80%;
+    height: auto ;
+  }
+
+  .createpost {
+    background-color: #FAEEE2;
+    font-weight: 600;
+    font-style: normal;
+    padding: 3rem 2rem ; 
+  }
+
+  .text {
+    font-size: 2.8rem;
+    letter-spacing: -2px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+  .textcolor {
+    font-style: italic;
+    color: #7E5FCA;
+  }
+
+  .createbtn {
+    margin-top: 20px;
+  }
+
+  .createbtn > img {
+    width: 60% ;
+  }
+
+  .social-media {
+    display: flex;
+    flex-direction: column;
+    font-weight: 500;
+    background-color: #7651DC;
+    justify-content: center;
+    align-items: center;
+    padding : 3rem 2rem ;
+    gap: 0.9rem ;
+  }
+
+  .social-text {
+    color: #FFFDFF;
+    padding: 0px 0px;
+    font-size: 3.5rem;
+    text-align: center;
+    letter-spacing: -1px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+  .highlighted {
+    color: #FDCC73;
+  }
+
+  .italic {
+    color: #FFFDFF;
+    font-style: italic;
+  }
+
+  .star {
+    width: 50% ;
+    margin-top: 15px;
+  }
+
+  .rating-text {
+    color: #FFFDFF;
+    opacity: 0.9;
+    font-weight: 200;
+    font-size: 1.5rem;
+  }
+
+  .schedule {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #DCD1FC;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    padding: 3rem 2rem;
+  }
+
+  .schedule > h2 {
+    font-size: 2rem;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 1rem 0px ;
+  }
+
+  .schedule > img {
+    width: 100% ;
+  }
+
+  .schedule > p {
+    text-align: center;
+    padding-top: 1rem;
+    font-size: 1.7rem;
+    font-weight: 500;
+  }
+
+  .manage-accounts {
+    background-color: #FFFFFF;
+    padding: 2rem 1rem ;
+  }
+
+  .manage-accounts > img {
+    width: 100% ;
+    padding: 1rem 0.5rem ;
+  }
+
+  .manage-accounts > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 0rem 1rem ;
+    padding-right: 2rem;
+  }
+
+  .maintain-posting-schedule {
+    background-color: #FFCC69;
+    padding: 3rem 2rem;
+    padding-bottom: 0rem ;
+  }
+
+  .maintain-posting-schedule > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 0px;
+    line-height: 0.95;
+  }
+
+  .maintain-posting-schedule > img {
+    width: 65%;
+    margin-top: 1rem;
+    margin-bottom: -1.5rem;
+  }
+
+  .write-content {
+    background-color: #FFCC69;
+    padding: 2rem 2rem;
+  }
+
+  .write-content > h2 {
+    font-size: 2.6rem;
+    font-weight: 600;
+    letter-spacing: -1px;
+    word-spacing: 2px;
+    line-height: 1.0;
+    padding-bottom: 2rem;
+  }
+
+  .write-content > img {
+    width: 80% ;
+  }
+
+  .grow-audience-section {
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem 2rem ;
+  }
+
+  .grow-audience-section > h1 {
+    font-size: 3.7rem;
+    font-weight: 600;
+    
+  }
+
+  .grow-audience-section > h5 {
+    font-size: 1.5rem;
+    letter-spacing: 0px;
+    font-weight: 500;
+    padding: 0.5rem 0.5rem ;
+  }
+
+  .audience-photos {
+    width: 60% ;
+    margin-top: 10px;
+    padding: 1rem 0rem ;
+  }
+
+  .grow-followers {
+    background-color: #7651DC;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 3rem 2rem ;
+    gap: 2rem ;
+
+  }
+
+  .grow-followers > img {
+    width: 80%;
+  }
+
+  .grow-followers > h2 {
+  color: #FFFDFF;
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 1.0;
+    text-align: center;
+  }
+
+@media (min-width: 768px) {
+  .grid {
+
+    width: 100%;
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(12, 140px);
+    gap: 20px ;
+    grid-template-areas: 
+      "social-media social-media social-media social-media "
+      "social-media social-media social-media social-media"
+      "Manage-accounts Manage-accounts schedule schedule"
+      "Manage-accounts Manage-accounts schedule schedule"
+      "maintain-schedule maintain-schedule schedule schedule"
+      "maintain-schedule maintain-schedule schedule schedule"
+      "grow-follower grow-follower grow-follower grow-follower"
+      "grow-follower grow-follower grow-follower grow-follower"
+      "write-content write-content create-post create-post"
+      "write-content write-content create-post create-post"
+      "write-content write-content grow-audience grow-audience"
+      "write-content write-content grow-audience grow-audience"
+      
+
+      
+    ;
+
+  }
+
+  
+
+  .createpost {
+    font-weight: 500;
+    font-style: normal;
+    padding: 30% 10%; 
+  }
+
+  .text {
+    font-size: 2.5rem;
+    letter-spacing: -2px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+  .createbtn {
+    margin-top: 20px;
+  }
+
+  .social-media {
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    background-color: #7651DC;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .social-text {
+    padding: 0px 10%;
+    font-size: 3.5rem;
+    text-align: center;
+    letter-spacing: -1px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+
+  .star {
+    width: 33% ;
+    margin-top: 15px;
+  }
+
+  .rating-text {
+    font-weight: 200;
+  }
+
+  .schedule {
+    display: block;
+    font-weight: 600;
+    padding: 12% 10%;
+  }
+
+  .schedule > h2 {
+    font-size: 1.6rem;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 1rem 0px ;
+  }
+
+  .schedule > img {
+    width: 150% ;
+    max-width: 350px;
+  }
+
+  .schedule > p {
+    padding-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: 400;
+  }
+
+  .manage-accounts {
+    background-color: #FFFFFF;
+  }
+
+  .manage-accounts > img {
+    width: 140% ;
+    padding: 1rem 0.5rem ;
+  }
+
+  .manage-accounts > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 0rem 1rem ;
+    padding-right: 2rem;
+  }
+
+  .maintain-posting-schedule {
+    padding: 12% 10%;
+  }
+
+  .maintain-posting-schedule > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 1rem 0rem ;
+    padding-right: 1rem;
+  }
+
+  .maintain-posting-schedule > img {
+    width: 100%
+  }
+
+  .write-content {
+    background-color: #FFCC69;
+    padding: 12% 10%;
+  }
+
+  .write-content > h2 {
+    font-size: 2.2rem;
+    font-weight: 500;
+    letter-spacing: -2px;
+    word-spacing: 2px;
+    line-height: 0.85;
+    padding: 0rem 2.5rem 2rem 0rem;
+  }
+
+  .write-content > img {
+    width: 105% ;
+  }
+
+  .grow-audience-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 1rem ;
+  }
+
+  .grow-audience-section > h1 {
+    font-size: 3.7rem;
+    font-weight: 600;
+    
+  }
+
+  .grow-audience-section > h5 {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+    padding: 0.8rem 0.8rem ;
+  }
+
+  .audience-photos {
+    width: 70% ;
+    margin-top: 10px;
+    padding: 1rem 0rem ;
+  }
+
+  .grow-followers {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 1rem 1.5rem ;
+    gap: 0.5rem ;
+
+  }
+
+  .grow-followers > img {
+    width: 45%;
+    max-width: 250px;
+  }
+
+  .grow-followers > h2 {
+    font-size: 2.3rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 1.0;
+    padding-right: 1rem ;
+  }
+}
+
+/* Laptop */
+@media (min-width: 1024px) {
+  .app {
+    display: grid;
+    grid-template-columns: 1fr minmax(auto, 1780px) 1fr ;
+    grid-template-rows: auto; 
+    grid-template-areas: 
+      ". main .";
+
+  }
+
+  .grid {
+
+    width: 100%;
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: repeat(6, 125px);
+    gap: 20px ;
+    grid-area: main;
+    grid-template-areas: 
+      "create-post social-media social-media schedule"
+      "create-post social-media social-media schedule"
+      "create-post Manage-accounts maintain-schedule schedule"
+      "write-content Manage-accounts maintain-schedule schedule"
+      "write-content grow-audience grow-follower grow-follower"
+      "write-content grow-audience grow-follower grow-follower"
+      
+
+  }
+
+  
+
+  .createpost {
+    font-weight: 500;
+    font-style: normal;
+    padding: 30% 10%; 
+  }
+
+  .text {
+    font-size: 2.5rem;
+    letter-spacing: -2px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+
+  .createbtn {
+    margin-top: 20px;
+  }
+
+  .social-media {
+    display: flex;
+    flex-direction: column;
+    font-weight: 400;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .social-text {
+    padding: 0px 10%;
+    font-size: 3.5rem;
+    text-align: center;
+    letter-spacing: -1px;
+    word-spacing: 2px;
+    line-height: 0.95;
+  }
+
+  .star {
+    width: 33% ;
+    margin-top: 15px;
+  }
+
+  .rating-text {
+    font-weight: 200;
+  }
+
+  .schedule {
+    display: block;
+    font-weight: 600;
+    padding: 12% 10%;
+  }
+
+  .schedule > h2 {
+    font-size: 1.6rem;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 1rem 0px ;
+  }
+
+  .schedule > img {
+    width: 150% ;
+    max-width: 350px;
+  }
+
+  .schedule > p {
+    padding-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: 400;
+  }
+
+  .manage-accounts > img {
+    width: 140% ;
+    max-width: 495px ;
+    min-width: 415px;
+  }
+
+  .manage-accounts > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 0rem 1rem ;
+    padding-right: 2rem;
+  }
+
+  .maintain-posting-schedule {
+    padding: 12% 10%;
+  }
+
+  .maintain-posting-schedule > h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0px;
+    word-spacing: 2px;
+    line-height: 0.95;
+    padding: 1rem 0rem ;
+    padding-right: 1rem;
+  }
+
+  .maintain-posting-schedule > img {
+    width: 100% ;
+    max-width: 330px;
+  }
+
+  .write-content {
+    padding: 12% 10%;
+  }
+
+  .write-content > h2 {
+    font-size: 2.2rem;
+    font-weight: 500;
+    letter-spacing: -2px;
+    word-spacing: 2px;
+    line-height: 0.85;
+    padding: 0rem 2.5rem 2rem 0rem;
+  }
+
+  .write-content > img {
+    width: 105% ;
+    max-width: 335px;
+  }
+
+  .grow-audience-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 1rem ;
+  }
+
+  .grow-audience-section > h1 {
+    font-size: 3.7rem;
+    font-weight: 600;
+    
+  }
+
+  .grow-audience-section > h5 {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    font-weight: 400;
+    padding: 0.8rem 0.8rem ;
+  }
+
+  .audience-photos {
+    width: 70% ;
+    max-width: 240px;
+    margin-top: 10px;
+    padding: 1rem 0rem ;
+  }
+
+  .grow-followers {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 1rem 1.5rem ;
+    gap: 0.5rem ;
+
+  }
+
+  .grow-followers > img {
+    width: 45%;
+    max-width: 250px;
+  }
+
+  .grow-followers > h2 {
+    font-size: 2.3rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 1.0;
+    padding-right: 1rem ;
+  }
+}
